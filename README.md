@@ -75,6 +75,9 @@ json
   "churn_probability": 0.78,
   "churn_prediction": 1
 }
+项目截图
+
+<img width="1765" height="919" alt="image" src="https://github.com/user-attachments/assets/00ca49d4-e8f1-48c3-a68f-9688c02ae953" />
 
 未来改进
 添加模型版本管理（MLflow）
